@@ -454,7 +454,7 @@
 3	gauuōi.	gao-	NOUN	_	Case=Dat|Gender=Fem|Number=Sing	4	iobj	_	Gloss=cow
 4	ratuš.	ratu-	NOUN	_	Case=Nom|Gender=Masc|Number=Sing	0	root	_	Gloss=model
 5	hiiat̰.	ya-	PRON	_	Case=Nom|Gender=Neut|Number=Sing|PronType=Rel	8	amod	_	Gloss=which
-6	hīm.	hi-	PRON	_	Case=Acc|Gender=Femn|Number=Sing|Person=3|PronType=Prs	7	obj	_	Gloss=she
+6	hīm.	hi-	PRON	_	Case=Acc|Gender=Fem|Number=Sing|Person=3|PronType=Prs	7	obj	_	Gloss=she
 7	dātā.	dā-	VERB	_	Aspect=Perf|Mood=Jus|Number=Plur|Person=2|Tense=Past|VerbForm=Fin|Voice=Act	4	acl:relcl	_	Gloss=give
 8	xšaiiaṇtō.	xšā-	VERB	_	Aspect=Imp|Case=Nom|Gender=Masc|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	7	nsubj	_	Gloss=have-command
 9	hadā.	hadā	ADP	_	_	10	case	_	Gloss=together-with
@@ -668,7 +668,7 @@
 2	tē.	tū	PRON	_	Case=Gen|Number=Sing|Person=2|PronType=Prs	7	iobj	_	Gloss=you
 3	vohū.	vahu-	ADJ	_	Case=Ins|Gender=Neut|Number=Sing	4	amod	_	Gloss=good
 4	manaŋhā.	manah-	NOUN	_	Case=Ins|Gender=Neut|Number=Sing	7	obl	_	Gloss=thought
-5	yə.	ya-	PRON	_	Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	1	appos	_	Gloss=who|SpaceAfter=No
+5	yə.	ya-	PRON	_	Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	1	appos	_	Gloss=who
 6	ī.	i-	PRON	_	Case=Acc|Gender=Neut|Number=Plur|Person=3|PronType=Prs	7	obj	_	Gloss=these
 7	dāiiāt̰.	dā-	VERB	_	Aspect=Imp|Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	Gloss=give
 8	ə̄əāuuā.	āuuā	ADV	_	_	7	advmod	_	Gloss=down
