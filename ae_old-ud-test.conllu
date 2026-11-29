@@ -1,6 +1,6 @@
 # sent_id = GY28.0.0
 # text = yānīm. manō. yānīm. vacō. yānīm. š́iiaōϑnəm. aṣ̌aōnō. zaraϑuštrahe. fərā. aməṣ̌ā. spəṇtā. gāϑā̊. gə̄uruuāin.
-# translation = The thought to request, the word to request, the action to request of the righteous Zarathustra, forth, may the bounteous immortals take up the Gathas
+# translation = The thought to request, the word to request, the action to request of the righteous Zarathustra, forth, may the bounteous immortals take up the Gathas.
 # org_sent_id = GY28.0.0
 1	yānīm.	yāna-	NOUN	_	Case=Acc|Gender=Neut|Number=Sing	2	nmod	_	Gloss=request
 2	manō.	manah-	NOUN	_	Case=Nom|Gender=Neut|Number=Sing	0	root	_	Gloss=thought
@@ -18,7 +18,7 @@
 
 # sent_id = GY28.0.1
 # text = nəmō. və̄. gāϑā̊. aṣ̌aōnīš.
-# translation = Homage to you, righteous Gāthās
+# translation = Homage to you, righteous Gāthās.
 # org_sent_id = GY28.0.1
 1	nəmō.	nəmah-	NOUN	_	Case=Nom|Gender=Neut|Number=Sing	0	root	_	Gloss=homage
 2	və̄.	yūš	PRON	_	Case=Dat|Number=Plur|Person=2|PronType=Prs	1	nmod	_	Gloss=you
@@ -46,7 +46,7 @@
 15	manaŋhō.	manah-	NOUN	_	Case=Gen|Gender=Neut|Number=Sing	14	nmod	_	Gloss=thought
 16	yā.	ya-	PRON	_	Case=Ins|Gender=Fem|Number=Sing|PronType=Rel	17	obl	_	Gloss=which
 17	xšnəuuīšā.	xšnū-	VERB	_	Aspect=Perf|Mood=Opt|Number=Sing|Person=2|Tense=Past|VerbForm=Fin|Voice=Mid	14	acl:relcl	_	Gloss=seek-favour
-18	gə̄uš	gao-	NOUN	_	Case=Gen|Gender=Masc|Number=Sing	20	nmod	_	Gloss=cow|SpaceAfter=No
+18	gə̄uš	gao-	NOUN	_	Case=Gen|Gender=Fem|Number=Sing	20	nmod	_	Gloss=cow|SpaceAfter=No
 19	cā.	-ca	CCONJ	_	_	18	cc	_	Gloss=and
 20	uruuānəm.	uruuan-	NOUN	_	Case=Acc|Gender=Masc|Number=Sing	17	obj	_	Gloss=soul
 
@@ -71,7 +71,7 @@
 15	manaŋhō.	manah-	NOUN	_	Case=Gen|Gender=Neut|Number=Sing	14	nmod	_	Gloss=thought
 16	yā.	ya-	PRON	_	Case=Ins|Gender=Fem|Number=Sing|PronType=Rel	17	obl	_	Gloss=which
 17	xšnəuuīšā.	xšnū-	VERB	_	Aspect=Perf|Mood=Opt|Number=Sing|Person=2|Tense=Past|VerbForm=Fin|Voice=Mid	14	acl:relcl	_	Gloss=seek-favour
-18	gə̄uš	gao-	NOUN	_	Case=Gen|Gender=Masc|Number=Sing	20	nmod	_	Gloss=cow|SpaceAfter=No
+18	gə̄uš	gao-	NOUN	_	Case=Gen|Gender=Fem|Number=Sing	20	nmod	_	Gloss=cow|SpaceAfter=No
 19	cā.	-ca	CCONJ	_	_	18	cc	_	Gloss=and
 20	uruuānəm.	uruuan-	NOUN	_	Case=Acc|Gender=Masc|Number=Sing	17	obj	_	Gloss=soul
 
@@ -104,7 +104,7 @@
 
 # sent_id = GY28.3
 # text = yə̄. vā̊. aṣ̌ā. ufiiānī. manascā. vohū. apaōuruuīm. mazdąmcā. ahurəm. yaēibiiō. xšaϑrəmcā. aγžaōnuuamnəm. varədaitī. ārmaitiš. ā. mōi. rafəδrāi. zauuə̄ṇg. jasatā.
-# translation = I who will praise you with Truth, and unprecedented good thought, and the Lord Mazda, for whom Armaiti makes the undiminished power grow: come here to my calls for support
+# translation = I who will praise you with Truth, and unprecedented good thought, and the Lord Mazda, for whom Armaiti makes the undiminished power grow: come here to my calls for support.
 # org_sent_id = GY28.3
 1	yə̄.	ya-	PRON	_	Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	4	nsubj	_	Gloss=who
 2	vā̊.	yūš	PRON	_	Case=Acc|Number=Plur|Person=2|PronType=Prs	4	obj	_	Gloss=you
@@ -188,7 +188,7 @@
 
 # sent_id = GY28.6
 # text = vohū. gaidī. manaŋhā. dāidī. aṣ̌ā. dā̊. darəgāiiū. ərəšuuāiš. tū. uxδāiš. mazdā. zaraϑuštrāi. aōjōnghuuat̰. rafənō. aɱaibiiācā. ahurā. yā. daibišuuatō. duuaēšā̊. tauruuaiiāmā.
-# translation =  Invoke with good thought, give with order the gift bestowing a long lifespan, with the right words, oh Lord Mazda, and strong support for Zarathustra, and for us, may we overcome the hostilities of the enemy with shis.
+# translation =  Invoke with good thought, give with order the gift bestowing a long lifespan, with the right words, oh Lord Mazda, and strong support for Zarathustra, and for us, may we overcome the hostilities of the enemy with this.
 # org_sent_id = GY28.6
 1	vohū.	vahu-	ADJ	_	Case=Ins|Gender=Neut|Number=Sing	3	amod	_	Gloss=good
 2	gaidī.	gam-	VERB	_	Aspect=Perf|Mood=Imp|Number=Sing|Person=2|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Gloss=go
@@ -214,7 +214,7 @@
 
 # sent_id = GY28.7
 # text = dāidī. aṣ̌ā. tąm. aṣ̌īm. vaŋhə̄uš. āiiaptā. manaŋhō. dāidī. tū. ārmaitē. vīštāspāi. īšəm. maibiiācā. dā̊stū. mazdā. xšaiiācā. yā. və̄. mąϑrā. srəuuīmā. rādā̊.
-# translation = Give through order this reward, this booty of good thought, oh Armaiti, give this tonic to Vistapa and to me, oh Mazda, may you give to me and have command by which we may hear generous gifts for you through the formula
+# translation = Give through order this reward, this booty of good thought, oh Armaiti, give this tonic to Vistapa and to me, oh Mazda, may you give to me and have command by which we may hear generous gifts for you through the formula.
 # org_sent_id = GY28.7
 1	dāidī.	dā-	VERB	_	Aspect=Perf|Mood=Imp|Number=Sing|Person=2|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Gloss=give
 2	aṣ̌ā.	aṣ̌a-	NOUN	_	Case=Ins|Gender=Neut|Number=Sing	1	obl	_	Gloss=order
@@ -306,8 +306,8 @@
 # text = at̰. yə̄ṇg. aṣ̌ā.at̰cā. vōistā. vaŋhə̄ušcā. dāϑə̄ṇg. manaŋhō. ərəϑβə̄ṇg. mazdā. ahurā. aēibiiō. pərənā. āpanāiš. kāməm.
 # translation = Thus those you know to be righteous through order and in agreement with good thought, O Lord Mazda, may I fulfil for them their desire through attainments.
 # org_sent_id = GY28.10.0
-1	at̰.	at	PART	_	_	14	advmod	_	Gloss=thus
-2	yə̄ṇg.	ya-	PRON	_	Case=Acc|Gender=Masc|Number=Plur|PronType=Rel	5	obj	_	Gloss=which
+1	at̰.	at̰	PART	_	_	14	advmod	_	Gloss=thus
+2	yə̄ṇg.	ya-	PRO0N	_	Case=Acc|Gender=Masc|Number=Plur|PronType=Rel	5	obj	_	Gloss=which
 3	aṣ̌ā.at̰	aṣ̌a-	NOUN	_	Case=Abl|Gender=Neut|Number=Sing	8	nmod	_	Gloss=order|SpaceAfter=No
 4	cā.	-ca	CCONJ	_	_	3	cc	_	Gloss=and
 5	vōistā.	vaēd-	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	14	ccomp	_	Gloss=know
@@ -435,3 +435,404 @@
 4	vohū.	vahu-	ADJ	_	Case=Ins|Gender=Masc|Number=Sing	5	amod	_	Gloss=good
 5	vāstriiā.	vāstriia-	NOUN	_	Case=Ins|Gender=Masc|Number=Sing	3	obj	_	Gloss=pasture
 
+# sent_id = GY29.2.0
+# text = adā. tašā. gə̄uš. pərəsat̰. aṣ̌əm.
+# translation = Then the fashioner of the cow asked Order:
+# org_sent_id = GY29.2.0
+1	adā.	adā.	ADV	_	_	4	advmod	_	Gloss=then
+2	tašā.	tašan-	NOUN	_	Case=Nom|Gender=Masc|Number=Sing	4	nsubj	_	Gloss=fashioner
+3	gə̄uš.	gao-	NOUN	_	Case=Gen|Gender=Fem|Number=Sing	2	nmod	_	Gloss=cow
+4	pərəsat̰.	pars-	VERB	_	Aspect=Imp|Mood=Jus|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	Gloss=ask
+5	aṣ̌əm	aṣ̌a-	NOUN	_	Case=Acc|Gender=Neut|Number=Sing	4	obj	_	Gloss=order
+
+# sent_id = GY29.2.1
+# text = kaϑā. tōi. gauuōi. ratuš. hiiat̰. hīm. dātā. xšaiiaṇtō. hadā. vāstrā. gaōdāiiō. ϑβaxšō.
+# translation = "How is your judgement for the Cow, when you rulers have given her, together with pasture, the nurture of cattle-rearing?
+# org_sent_id = GY29.2.1
+1	kaϑā.	kaϑā	ADV	_	_	4	nsubj	_	Gloss=how
+2	tōi.	tū	PRON	_	Case=Gen|Number=Sing|Person=2|PronType=Prs	4	nmod	_	Gloss=you
+3	gauuōi.	gao-	NOUN	_	Case=Dat|Gender=Fem|Number=Sing	4	iobj	_	Gloss=cow
+4	ratuš.	ratu-	NOUN	_	Case=Nom|Gender=Masc|Number=Sing	0	root	_	Gloss=model
+5	hiiat̰.	ya-	PRON	_	Case=Nom|Gender=Neut|Number=Sing|PronType=Rel	8	amod	_	Gloss=which
+6	hīm.	hi-	PRON	_	Case=Acc|Gender=Femn|Number=Sing|Person=3|PronType=Prs	7	obj	_	Gloss=she
+7	dātā.	dā-	VERB	_	Aspect=Perf|Mood=Jus|Number=Plur|Person=2|Tense=Past|VerbForm=Fin|Voice=Act	4	acl:relcl	_	Gloss=give
+8	xšaiiaṇtō.	xšā-	VERB	_	Aspect=Imp|Case=Nom|Gender=Masc|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	7	nsubj	_	Gloss=have-command
+9	hadā.	hadā	ADP	_	_	10	case	_	Gloss=together-with
+10	vāstrā.	vāstar-	NOUN	_	Case=Ins|Gender=Masc|Number=Sing	num	obl	_	Gloss=forager
+11	gaōdāiiō.	gao.dāiiah-	ADJ	Case=Acc|Gender=Neut|Number=Sing	11	amod	_	Gloss=cow-nourishing
+12	ϑβaxšō.	ϑβaxša	NOUN	_	Case=Acc|Gender=Neut|Number=Sing	6	conj	_	Gloss=diligence
+
+# sent_id = GY29.2.2
+# text = kə̄m. hōi. uštā. ahurəm.
+# translation = Whom do you wish to be her lord?
+# org_sent_id = GY29.2.2
+1	kə̄m.	ka-	PRON	_	Case=Acc|Gender=Masc|Number=Sing|PronType=Int	4	amod	_	Gloss=who
+2	hōi.	hi-	PRON	_	Case=Dat|Gender=Femn|Number=Sing|Person=3|PronType=Prs	4	nmod	_	Gloss=she
+3	uštā.	vas-	VERB	_	Aspect=Imp|Mood=Jus|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	Gloss=wish
+4	ahurəm.	ahura-	NOUN	_	Case=Acc|Gender=Masc|Number=Sing	3	appos	_	Gloss=Lord
+
+# sent_id = GY29.2.3
+# text = yə̄. drəguuōdəbīš. aēšəməm. vādāiiōit̰.
+# translation = Who would drive away the wrath of the possessors of the Lie?"
+# org_sent_id = GY29.2.3
+1	yə̄.	ya-	PRON	_	Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	4	nsubj	_	Gloss=who
+2	drəguuōdəbīš.	drəguuaṇt-	NOUN	_	Case=Ins|Gender=Masc|Number=Plur	3	nmod	_	Gloss=follower-of-the-lie
+3	aēšəməm.	aēšəm-	NOUN	_	Case=Acc|Gender=Masc|Number=Sing	4	obj	_	Gloss=wrath
+4	vādāiiōit̰.	vad-	VERB	_	Aspect=Imp|Mood=Jus|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	Gloss=repel<
+
+# sent_id = GY29.3.0
+# text = aɱāi. aṣ̌ā. nōit̰. sarəjā. aduuaēšō. gauuōi. paiti.mrauuat̰.
+# translation = To him, one who does not break the alliance with Truth and not hostile towards the Cow would answer:
+# org_sent_id = GY29.3.0
+1	aɱāi.	a-	PRON	_	Case=Dat|Gender=Masc|Number=Sing|PronType=Dem	7	iobj	_	Gloss=this
+2	aṣ̌ā.	aṣ̌a-	NOUN	_	Case=Ins|Gender=Neut|Number=Sing	4	nmod	_	Gloss=order
+3	nōit̰.	nōit̰	ADV	_	_	4	advmod	_	Gloss=not
+4	sarəjā.	sarəjan-	NOUN	_	Case=Nom|Gender=Masc|Number=Sing	7	nsubj	_	Gloss=breaker
+5	aduuaēšō.	aduuaēša-	ADJ	_	Case=Nom|Gender=Masc|Number=Sing	4	conj	_	Gloss=non-hostile
+6	gauuōi.	gao-	NOUN	_	Case=Dat|Gender=Fem|Number=Sing	5	nmod	_	Gloss=cow
+7	paiti.mrauuat̰.	paiti.mrao-	VERB	_	Aspect=Imp|Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	gloss=answer
+
+# sent_id = GY29.3.1
+# text = auuaēšąm. nōit̰. vīduiiē. yā. šauuaitē. ādrə̄ṇg. ərəšuuā̊ŋhō.
+# translation = "Not knowing those things by which he drives the weak towards the capacious.
+# org_sent_id = GY29.3.1
+1	auuaēšąm.	auua-	PRON	_	Case=Gen|Gender=Masc|Number=Plur|PronType=Dem	3	nmod	_	Gloss=that
+2	nōit̰.	nōit̰	ADV	_	_	3	advmod	_	Gloss=not
+3	vīduiiē.	vaēd-	VERB	_	Aspect=Imp|Case=Dat|Tense=Pres|VerbForm=Inf|Voice=Act	0	root	_	Gloss=know	
+4	yā.	ya-	PRON	_	Case=Ins|Gender=Fem|Number=Sing|PronType=Rel	5	obl	_	Gloss=which
+5	šauuaitē.	šaiiao-	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Mid	3	ccomp	_	Gloss=drive
+6	ādrə̄ṇg.	ādra-	ADJ	_	Case=Acc|Gender=Masc|Number=Plur	5	obj	Gloss=weak
+7	ərəšuuā̊ŋhō.	ərəšuua-	ADJ	_		Case=Acc|Gender=Masc|Number=Plur	5	obl	Gloss=capacious
+
+# sent_id = GY29.3.2
+# text = hātąm. huuō. aōjištō. yaɱāi. zauuə̄ṇg. jimā. kərədušā.
+# translation = He is the strongest of beings, to whom I shall go when called."
+# org_sent_id = GY29.3.2
+1	hātąm.	ah-	VERB	_	Aspect=Imp|Case=Gen|Gender=Masc|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	3	nmod	_	Gloss=be
+2	huuō.	ha-	PRON	_	Case=Nom|Gender=Masc|Number=Sing|PronType=Dem	3	nsubj	_	Gloss=that
+3	aōjištō.	ugra-	ADJ	_	Case=Nom|Degree=Sup|Gender=Masc|Number=Sing	0	root	_	Gloss=strong
+4	yaɱāi.	ya-	PRON	_	Case=Dat|Gender=Masc|Number=Sing|PronType=Rel	6	iobj	_	Gloss=which
+5	zauuə̄ṇg.	zauua-	NOUN	_	Case=Acc|Gender=Masc|Number=Sing	6	obl	_	Gloss=call
+6	jimā.	gam-	VERB	_	Aspect=Perf|Mood=Sub|Number=Sing|Person=1|Tense=Past|VerbForm=Fin|Voice=Act	3	cconj	Gloss=go
+7	kərəduš	kərədu-	ADJ	_	Case=Acc|Gender=Masc|Number=Plur	6	obl	_	Gloss=weak|SpaceAfter=No
+8	ā.	ā	ADV	_	_	6	advmod	_	Gloss=here
+
+# sent_id = GY29.4.0
+# text = mazdā̊. saxᵛārə̄. mairištō. yā. zī. vāuuərəzōi. pairī.ciϑīt̰. daēuuāišcā. maṣ̌iiāišcā. yācā. varəšaitē. aipī.ciϑīt̰.
+# translation = Mazda is the one who remembers best the solemn pacts which he has indeed made in the past with the daemons and with the mortals, and those which he will make in the future.
+# org_sent_id = GY29.4.0
+1	mazdā̊.	mazdā-	PROPN	_	Case=Nom|Gender=Masc|Number=Sing	3	nsubj	_	Gloss=Mazda
+2	saxᵛārə̄.	saxᵛarn-	NOUN	Case=Acc|Gender=Neut|Number=Plur	3	obj	_	Gloss=verse
+3	mairištō.	mar-	ADJ	_	Case=Nom|Degree=Sup|Gender=Masc|Number=Sing	0	root	_	Gloss=remembering
+4	yā. 	ya-	PRON	_	Case=Acc|Gender=Neut|Number=Plur|PronType=Rel	6	obj	_	Gloss=which
+5	zī. 	zī	PART	_	_	6	advmod	_	Gloss=indeed
+6	vāuuərəzōi.	varz-	VERB	_	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Mid	3	cconj	_	Gloss=produce
+7	pairī.ciϑīt̰.	pairī.ciϑīt	ADV	_	_	6	advmod	_	Gloss=until-now
+8	daēuuāiš	daēuua--	NOUN	_	Case=Ins|Gender=Masc|Number=Plur	6	obl	_	Gloss=daemon|SpaceAfter=No
+9	cā.	-ca	CCONJ	_	_	8	cc	_	Gloss=and
+10	maṣ̌iiāiš	maṣ̌iia-	NOUN	_	Case=Ins|Gender=Masc|Number=Plur	8	conj	_	Gloss=mortal|SpaceAfter=No
+11	cā.	-ca	CCONJ	_	_	10	cc	_	Gloss=and
+12	yā	ya-	PRON	_	Case=Acc|Gender=Neut|Number=Plur|PronType=Rel	14	obj	_	Gloss=which|SpaceAfter=No
+13	cā.	-ca	CCONJ	_	_	13	cc	_	Gloss=and
+14	varəšaitē.	varz-	VERB	_	Aspect=Perf|Mood=Sub|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Mid	6	conj	_	Gloss=produce
+15	aipī.ciϑīt̰.	aipī.ciϑīt	ADV	_	_	14	advmod	_	Gloss=forever
+
+# sent_id = GY29.4.1
+# text = huuō. vīcirō. ahurō.
+# translation = He is the discerning Lord.
+# org_sent_id = GY29.4.1
+1	huuō.	ha-	PRON	_	Case=Nom|Gender=Masc|Number=Sing|PronType=Dem	3	nsubj	_	Gloss=that 
+2	vīcirō.	vīcira-	ADJ	_	Case=Nom|Gender=Masc|Number=Sing	3	amod	_	Gloss=discerning
+3	ahurō.	ahura-	NOUN	_	Case=Nom|Gender=Masc|Number=Sing	0	root	_	Gloss=Lord
+
+# sent_id = GY29.4.2
+# text = aϑā. nə̄. aŋhat̰. yaϑā. huuō. vasat̰.
+# translation = Thus, it shall be for us as he wishes.
+# org_sent_id = GY29.4.2
+1	aϑā.	aϑā	ADV	_	_	3	advmod	_	Gloss=thus
+2	nə̄.	vaēm	PRON	_	Case=Dat|Number=Plur|Person=1|PronType=Prs	3	iobj	_	Gloss=we
+3	aŋhat̰.	ah-	VERB	_	Aspect=Imp|Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	Gloss=be
+4	yaϑā.	yaϑā	ADV	_	_	5	advmod	_	Gloss=how	
+5	huuō.	ha-	PRON	_	Case=Nom|Gender=Masc|Number=Sing|PronType=Dem	5	nsubj	_	Gloss=that
+6	vasat̰.	vas-	VERB	_	Aspect=Imp|Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	ccomp	_	Gloss=wish
+
+# sent_id = GY29.5.0
+# text = at̰. vā. ustānāiš. ahuuā. zastāiš. frīnəmnā. ahurāi.ā.
+# translation = And so we two, with outstretched hands and with fervour, devote ourselves to the Lord:
+# org_sent_id = GY29.5.0
+1	at̰.	at	PART	_	_	4	advmod	_	Gloss=thus
+2	vā.	yūš	PRON	_	Case=Acc|Number=Plur|Person=2|PronType=Prs	4	obj	_	Gloss=you
+3	ustānāiš.	ustāna-	ADJ	_	Case=Ins|Gender=Masc|Number=Plur	5	amod	_	Gloss=outstretched
+4	ahuuā.	ah-	VERB	Aspect=Imp|Mood=Ind|Number=Dual|Person=1|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Gloss=be-present
+5	zastāiš.	zasta-	NOUN	_	Case=Ins|Gender=Masc|Number=Pliur	4	obl	_	Gloss=hand
+6	frīnəmnā.	fraē-	VERB	_	Aspect=Imp|Case=Nom|Gender=Masc|Number=Dual|Tense=Pres|VerbForm=Part|Voice=Mid	4	nsubj	_	Gloss=make-friendly
+7	ahurāi.	ahura-	NOUN	_	Case=Dat|Gender=Masc|Number=Sing	4	iobj	_	Gloss=Lord|SpaceAfter=No
+8	ā.	ā	ADV	_	_	4	advmod	_	Gloss=here
+
+# sent_id = GY29.5.1
+# text = mə̄. uruuā. gə̄ušcā. aziiā̊. hiiat̰. mazdąm. duuaidī. fərasābiiō.
+# translation = My soul and that of the fertile cow would entrust our questions to Mazda:
+# org_sent_id = GY29.5.1
+1	mə̄.	ma-	PRON	_	Case=Nom|Gender=Masc|Number=Sing|Person=1|Poss=Yes|PronType=Prs	2	amod	_	Gloss=my
+2	uruuā.	uruuan-	NOUN	_	Case=Nom|Gender=Masc|Number=Sing	8	nsubj	_	Gloss=soul
+3	gə̄uš	gao-	NOUN	_	Case=Gen|Gender=Fem|Number=Sing	2	conj	_	Gloss=cow
+4	cā.	-ca	CCONJ	_	_	3	cc	_	Gloss=and
+5	aziiā̊.	azī-	ADJ	_	Case=Gen|Gender=Fem|Nubmer=Sing	3	amod	_	Gloss=fertile
+6	hiiat̰.	hiiat	SCONJ	_	_	8	amod	_	Gloss=as
+7	mazdąm.	mazdā-	PROPN	_	Case=Acc|Gender=Masc|Number=Sing	8	obj	_	Gloss=Mazda
+8	duuaidī.	dā-	VERB	_	Aspect=Perf|Mood=Jus|Number=Dual|Person=1|Tense=Past|VerbForm=Fin|Voice=Act	0	root	Gloss=give	
+9	fərasābiiō.	frasā-	NOUN	_	Case=Dat|Gender=Fem|Number=Plur	8	obl	_	Gloss=question
+
+# sent_id = GY29.5.2
+# text = nōit̰. ərəžəjiiōi. frajiiāitiš. nōit̰. fšuiieṇtē. drəguuasū. pairī.
+# translation = Is there no prospect of life for the righteous, not for the cattle-breeder among the followers of the Lie?
+# org_sent_id = GY29.5.2
+1	nōit̰.	nōit̰	ADV	_	_	3	advmod	_	Gloss=not
+2	ərəžəjiiōi.	ərəžjī-	ADJ	_	Case=Dat|Gender=Masc|Number=Plur	3	iobj	_	Gloss=righteous
+3	frajiiāitiš. 	frajiiāiti-	NOUN	_	Case=Nom|Gender=Fem|Number=Sing	0	root	_	Gloss=means-of-survival
+4	nōit̰.	nōit̰	ADV	_	_	5	advmod	_	Gloss=not
+5	fšuiieṇtē.	fšuiiaṇt-	NOUN	_	Case=Dat|Gender=Masc|Number=Sing	2	conj	_	Gloss=cattle-breeder
+6	drəguuasū.	drəguuaṇt-	NOUN	_	Case=Loc|Gender=Masc|Number=Plur	5	nmod	_	Gloss=follower-of-the-lie
+7	pairī.	pairī	ADP	_	_	6	case	_	Gloss=among
+
+# sent_id = GY29.6.0
+# text = at̰. ə̄.vaōcat̰. ahurō. mazdā̊. vīduuā̊. vafūš. viiānaiiā.
+# translation = Then the Lord Mazda, the Knowing One, spoke the solemn words through insight:
+# org_sent_id = GY29.6.0
+1	at̰.	at	PART	_	_	2	advmod	_	Gloss=thus
+2	ə̄.vaōcat̰.	mrao-	VERB	_	Aspect=Perf|Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Gloss=say
+3	ahurō.	ahura-	NOUN	_	Case=Nom|Gender=Masc|Number=Sing	2	nsubj	_	Gloss=Lord
+4	mazdā̊.	mazdā-	PROPN	_	Case=Nom|Gender=Masc|Number=Sing	3	appos	_	Gloss=Mazda
+5	vīduuā̊.	vīduuah-	VERB	Aspect=Perf|Case=Nom|Gender=Masc|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	3	amod	_	Gloss=know
+6	vafūš.	vafu-	NOUN	_	Case=Acc|Gender=Masc|Number=Plur	3	obj	_	Gloss=hymn
+7	viiānaiiā.	viiānā-	NOUN	_	Case=Ins|Gender=Fem|Number=Sing	2	obl	_	Gloss=insight
+
+# sent_id = GY29.6.1
+# text = nōit̰. aēuuā. ahū. vistō. naēdā. ratuš. aṣ̌āt̰cīt̰. hacā.
+# translation = Not by one lord an arbiter has been found, nor from order itself.
+# org_sent_id = GY29.6.1
+1	nōit̰.	nōit̰	ADV	_	_	4	advmod	_	Gloss=not
+2	aēuuā.	aēuua-	NUM	_	Case=Ins|Gender=Masc|Number=Sing|NumType=Card	3	amod	_	Gloss=one
+3	ahū.	ahu-	NOUN	_	Case=Ins|Gender=Masc|Number=Sing	4	obl	Gloss=life
+4	vistō.	vaēd-	VERB	_	Aspect=Perf|Case=Nom|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Mid	0	root	_	Gloss=find
+5	naēdā.	naēdā	CCONJ	_	_	7	cc	_	Gloss=nor
+6	ratuš.	ratu-	NOUN	_	Case=Nom|Gender=Masc|Number=Sing	4	nsubj	_	Gloss=model
+7	aṣ̌āt̰	aṣ̌a-	NOUN	_	Case=Abl|Gender=Neut|Number=Sing	3	conj	_	Gloss=order|SpaceAfter=No
+8	cīt̰.	-cīt̰	PART	_	_	7	advmod	_	Gloss=itself
+9	hacā.	hacā	ADP	_	_	3	case	_	Gloss=from
+
+# sent_id = GY29.6.2
+# text = at̰. zī. ϑβā. fšuiiaṇtaēcā. vāstriiāicā. ϑβōrəštā. tatašā.
+# translation = But indeed, the Fashioner has fashioned you for the cattle-breeder and the herdsman.
+# org_sent_id = GY29.6.2
+1	at̰.	at	PART	_	_	9	advmod	_	Gloss=thus
+2	zī.	zī	PART	_	_	9	advmod	_	Gloss=indeed
+3	ϑβā.	tū	PRON	_	Case=Acc|Number=Sing|Person=2|PronType=Prs	num	obj	_	Gloss=you
+4	fšuiiaṇtaē	fšuiiaṇt-	NOUN	_	Case=Dat|Gender=Masc|Number=Sing	num	iobj	_	Gloss=cattle-breeder|SpaceAfter=No
+5	cā.	-ca	CCONJ	_	_	4	cc	_	Gloss=and
+6	vāstriiāi	vāstriia-	NOUN	_	Case=Dat|Gender=Masc|Number=Sing	4	conj	_	Gloss=herdsman|SpaceAfter=No
+7	cā.	-ca	CCONJ	_	_	6	cc	_	Gloss=and
+8	ϑβōrəštā.	θβōrəštar-	NOUN	_	Case=Nom|Gender=Masc|Number=Sing	nsubj	8	_	Gloss=carpenter
+9	tatašā.	taš-	VERB	_	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	Gloss=fashion
+
+# sent_id = GY29.7.0
+# text = tə̄m. āzūtōiš. ahurō. mąϑrəm. tašat̰. aṣ̌ā. hazaōšō. mazdā̊. gauuōi. xšuuīdəmcā.
+# translation = Lord Mazda, in harmony with order, fashioned this formula of libation and milk for the cow. 
+# org_sent_id = GY29.7.0
+1	tə̄m.	ta-	PRON	_	Case=Acc|Gender=Masc|Number=Sing|PronType=Dem	4	amod	_	Gloss=this
+2	āzūtōiš.	āzūiti-	NOUN	_	Case=Gen|Gender=Fem|Number=Sing	4	nmod	_	Gloss=libation
+3	ahurō.	ahura-	NOUN	_	Case=Nom|Gender=Masc|Number=Sing	5	nsubj	_	Gloss=Lord
+4	mąϑrəm.	mąϑra-	NOUN	_	Case=Acc|Gender=Masc|Number=Sing	5	obj	_	Gloss=formula
+5	tašat̰.	taš-	VERB	_	Aspect=Perf|Mood=Jus|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Gloss=fashion
+6	aṣ̌ā.	aṣ̌a-	NOUN	_	Case=Ins|Gender=Neut|Number=Sing	5	obl	_	Gloss=order
+7	hazaōšō.	hazaōša-	ADJ	_	Case=Nom|Gender=Masc|Number=Sing	3	amod	_	Gloss=having-the-same-taste
+8	mazdā̊.	mazdā-	PROPN	_	Case=Nom|Gender=Masc|Number=Sing	3	appos	_	Gloss=Mazda
+9	gauuōi.	gao-	NOUN	_	Case=Dat|Gender=Fem|Number=Sing	num	iobj	_	Gloss=cow
+10	xšuuīdəm	xšuuīd-	NOUN	_	Case=Acc|Gender=Fem|Number=Sing	4	conj	_	Gloss=milk|SpaceAfter=No
+11	cā.	-ca	CCONJ	_	_	10	cc	_	Gloss=and
+
+# sent_id = GY29.7.1
+# text = huuō. urušaēibiiō. spəṇtō. sāsnaiiā.
+# translation = He is life-giving towards the weak in accordance with the instruction.
+# org_sent_id = GY29.7.1
+1	huuō.	ha-	PRON	_	Case=Nom|Gender=Masc|Number=Sing|PronType=Dem	3	nsubj	_	Gloss=that
+2	urušaēibiiō.	uruša-	ADJ	_	Case=Dat|Gender=Masc|Number=Plur	3	iobj	_	Gloss=meager
+3	spəṇtō.	spəṇta-	ADJ	_	Case=Nom|Gender=Masc|Number=Sing	0	root	_	Gloss=life-giving
+4	sāsnaiiā.	sāsnā-	NOUN	_	Case=Ins|Gender=Fem|Number=Sing	3	obl	_	Gloss=instruction
+
+# sent_id = GY29.7.2
+# text = kastē. vohū. manaŋhā. yə. ī. dāiiāt̰. ə̄əāuuā. marətaēibiiō.
+# translation = Who, through good thought, who might establish these things for mortals?
+# org_sent_id = GY29.7.2
+1	kas	ka-	PRON	_	Case=Nom|Gender=Masc|Number=Sing|PronType=Int	7	nsubj	_	Gloss=who|SpaceAfter=No
+2	tē.	tū	PRON	_	Case=Gen|Number=Sing|Person=2|PronType=Prs	7	iobj	_	Gloss=you
+3	vohū.	vahu-	ADJ	_	Case=Ins|Gender=Neut|Number=Sing	4	amod	_	Gloss=good
+4	manaŋhā.	manah-	NOUN	_	Case=Ins|Gender=Neut|Number=Sing	7	obl	_	Gloss=thought
+5	yə̄	ya-	PRON	_	Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	1	appos	_	Gloss=who|SpaceAfter=No
+6	ī.	i-	PRON	_	Case=Acc|Gender=Neut|Number=Plur|Person=3|PronType=Prs	7	obj	_	Gloss=these
+7	dāiiāt̰.	dā-	VERB	_	Aspect=Imp|Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	Gloss=give
+8	ə̄əāuuā.	āuuā	ADV	_	_	7	advmod	_	Gloss=down	
+9	marətaēibiiō.	marəta-	NOUN	_	Case=Dat|Gender=Masc|Number=Plur	7	iobj	_	Gloss=mortal
+
+# sent_id = GY29.8.0
+# text = aēm. mōi. idā. vistō. yə̄. nə̄. aēuuō. sāsnā̊. gūšatā. zaraϑuštrō. spitāmō.
+# translation = This one has been found here for me, the one who alone has heard our teachings: Zarathustra Spitama!
+# org_sent_id = GY29.8.0
+1	aēm.	aēm.	PRON	_	Case=Nom|Gender=Masc|Number=Sing|PronType=Dem	4	nsubj	_	Gloss=this
+2	mōi.	azəm	PRON	_	Case=Dat|Number=Sing|Person=1|PronType=Prs	4	iobj	_	Gloss=I
+3	idā.	idā	ADV	_	_	4	advmod	_	Gloss=here
+4	vistō.	vaēd-	VERB	_	Aspect=Perf|Case=Nom|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Mid	0	root	_	Gloss=find
+5	yə̄.	ya-	PRON	_	Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	9	nsubj	_	Gloss=who
+6	nə̄.	vaēm	PRON	_	Case=Gen|Number=Plur|Person=1|PronType=Prs	9	amod	_	Gloss=we
+7	aēuuō.	aēuua-	NUM	_	Case=Nom|Gender=Masc|Number=Sing|NumType=Card	5	amod	_	Gloss=one
+8	sāsnā̊.	sāsnā-	NOUN	_	Case=Acc|Gender=Femn|Number=Plur	9	obj	_	Gloss=instruction
+9	gūšatā.	gaoš-	VERB	_	Aspect=Perf|Mood=Jus|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Mid	1	ccomp	_	Gloss=listen
+10	zaraϑuštrō.	zaraϑuštra-	PROPN	_	Case=Nom|Gender=Masc|Number=Sing	5	appos	_	Gloss=Zarathustra
+11	spitāmō.	spitama-	PROPN	_	Case=Nom|Gender=Masc|Number=Sing	10	flat	_	Gloss=Spitama
+
+# sent_id = GY29.8.1
+# text = huuō. nə̄. mazdā. vaštī. aṣ̌āicā. carəkərəϑrā. srāuuaiieŋ́hē. hiiat̰. hōi. hudəmə̄m. diiāi. vaxəδrahiiā.
+# translation = He, O Mazda, wishes for us and for order to make the poems of praise heard, so that good control of speech may be found for him.
+# org_sent_id = GY29.8.1
+1	huuō.	ha-	PRON	_	Case=Nom|Gender=Masc|Number=Sing|PronType=Dem	4	nsubj	_	Gloss=that
+2	nə̄.	vaēm	PRON	_	Case=Dat|Number=Plur|Person=1|PronType=Prs	4	iobj	_	Gloss=we
+3	mazdā.	mazdā-	PROPN	_	Case=Voc|Gender=Masc|Number=Sing	4	vocative	_	Gloss=Mazda
+4	vaštī.	vas-	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	Gloss=wish
+5	aṣ̌āi	aṣ̌a-	NOUN	_	Case=Dat|Gender=Neut|Number=Sing	2	conj	_	Gloss=order|SpaceAfter=No
+6	cā. 	-ca	CCONJ	_	_	5	cc	_	Gloss=and
+7	carəkərəϑrā.	carəkərəϑra-	NOUN	_	Case=Acc|Gender=Neut|Number=Plur	8	obj	_	Gloss=poem-of-praise
+8	srāuuaiieŋ́hē.	srao-	VERB	_	Aspect=Imp|Tense=Pres|VerbForm=Inf|Voice=Act	4	obj	_	Gloss=listen
+9	hiiat̰.	hiiat	SCONJ	_	_	12	advmod	_	Gloss=as
+10	hōi.	hi-	PRON	_	Case=Dat|Gender=Masc|Number=Sing|Person=3|PronType=Prs	4	nmod	_	Gloss=she
+11	hudəmə̄m.	hudəma-	NOUN	_	Case=Acc|Gender=Masc|Number=Sing	12	obj	_	Gloss=good-control
+12	diiāi. 	dā-	VERB	_	Aspect=Perf|Mood=Opt|Number=Sing|Person=1|Tense=Past|VerbForm=Fin|Voice=Mid	4	ccomp	_	Gloss=find
+13	vaxəδrahiiā.	vaxəδra-	NOUN	Case=Gen|Gender=Neut|Number=Sing	11	nmod	_	Gloss=speech-organ
+
+# sent_id = GY29.9.0
+# text = at̰cā. gə̄uš. uruuā. raōstā.
+# translation = And then the soul of the cow lamented:
+# org_sent_id = GY29.9.0
+1	at̰	at̰	PART	_	_	5	advmod	_	Gloss=thus
+2	cā. 	-ca	CCONJ	_	_	1	cc	_	Gloss=and
+3	gə̄uš.	gao-	NOUN	_	Case=Gen|Gender=Fem|Number=Sing	3	nmod	_	Gloss=cow
+4	uruuā.	uruuan-	NOUN	_	Case=Nom|Gender=Masc|Number=Sing	4	nsubj	_	Gloss=soul
+5	raōstā.	raod-	VERB	_	Aspect=Perf|Mood=Jus|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Mid	0	root	_	Gloss=wail
+
+# sent_id = GY29.9.1
+# text = yə̄. anaēšəm. xšąnmə̄nē. rādəm. vācim. nərəš. asūrahiiā. yə̄m. ā. vasəmī. īšā. xšaϑrīm.
+# translation = "Am I prepared to accept a weak person, the voice of a feeble man, whom I wish to be strong in authority?
+# org_sent_id = GY29.9.1
+1	yə̄.	ya-	PRON	_	Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	9	nsubj	_	Gloss=who
+2	anaēšəm.	anaēša-	ADJ	_	Case=Acc|Gender=Masc|Number=Sing	4	obj	_	Gloss=weak
+3	xšąnmə̄nē.	xšąnman-	NOUN	_	Case=Dat|Gender=Neut|Number=Sing	4	obl	_	Gloss=pleasure
+4	rādəm.	rād-	VERB	_	Aspect=Imp|Mood=Jus|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	Gloss=prepare
+5	vācim. 	vak-	NOUN	_	Case=Acc|Gender=Masc|Number=Sing	3	conj	_	Gloss=voice
+6	nərəš.	nar-	NOUN	_	Case=Gen|Gender=Masc|Number=Sing	5	nmod	_	Gloss=man
+7	asūrahiiā.	asūra-	ADJ	_	Case=Gen|Gender=Masc|Number=Sing	6	amod	_	Gloss=without-vitalizing-power
+8	yə̄m.	ya-	PRON	_	Case=Acc|Gender=Masc|Number=Sing|PronType=Rel	10	obj	_	Gloss=which
+9	ā.	ā	ADV	_	_	10	advmod	_	Gloss=here
+10	vasəmī.	vas-	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	4	ccomp	_	Gloss=wish
+11	īšā.	īš-	ADJ	_	Case=Ins|Gender=Fem|Number=Sing	12	nmod	_	Gloss=invigorant
+12	xšaϑrīm.	xšaθriia-	ADJ	_	Case=Acc|Gender=Masc|Number=Sing	8	amod	_	Gloss=having-command
+
+# sent_id = GY29.9.2
+# text = kadā. yauuā. huuō. aŋhat̰. yə̄. hōi. dadat̰. zastauuat̰. auuō.
+# translation = When, during my lifetime, will he be who will give to her a helping hand?"
+# org_sent_id = GY29.9.2
+1	kadā.	kadā	ADV	_	_	4	advmod	_	Gloss=when
+2	yauuā.	āiiu-	NOUN	_	Case=Ins|Gender=Neut|Number=Sing	4	obl	_	Gloss=lifespan
+3	huuō.	ha-	PRON	_	Case=Nom|Gender=Masc|Number=Sing|PronType=Dem	3	nsubj	_	Gloss=that
+4	aŋhat̰.	ah-	VERB	_	Aspect=Imp|Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	Gloss=be
+5	yə̄.	ya-	PRON	_	Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	7	nsubj	_	Gloss=who
+6	hōi.	hi-	PRON	_	Case=Dat|Gender=Femn|Number=Sing|Person=3|PronType=Prs	4	iobj	_	Gloss=she
+7	dadat̰.	dā-	VERB	_	Aspect=Imp|Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	ccomp	_	Gloss=give
+8	zastauuat̰.	zastauuaṇt-	ADJ	_	Case=Acc|Gender=Neut|Number=Sing	9	amod	_	Gloss=with-hands
+9	auuō.	auuah-	NOUN	_	Case=Acc|Gender=Neut|Number=Sing	7	obj	_	Gloss=help
+
+# sent_id = GY29.10.0
+# text = yūžə̄m. aēibiiō. ahurā. aōgō. dātā. aṣ̌ā. xšaϑrəmcā. auuat̰. vohū. manaŋhā. yā. hušəitīš. rāmąmcā. dāt̰.
+# translation = "You, O Lord, may grant them strength and power through order; that power through Good Mind, by which they may obtain comfort and peace
+# org_sent_id = GY29.10.0
+1	yūžə̄m.	yūš	PRON	_	Case=Nom|Number=Sing|Person=2|PronType=Prs	5	nsubj	_	Gloss=you
+2	aēibiiō.	a-	PRON	_	Case=Dat|Gender=Masc|Number=Plur|PronType=Dem	5	iobj	_	Gloss=this
+3	ahurā.	ahura-	NOUN	_	Case=Voc|Gender=Masc|Number=Sing	3	vocative	_	Gloss=Lord
+4	aōgō.	aōgah-	NOUN	_	Case=Acc|Gender=Neut|Number=Sing	5	obj	_	Gloss=strength
+5	dātā.	dā-	VERB	_	Aspect=Perf|Mood=Jus|Number=Plur|Person=2|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Gloss=give
+6	aṣ̌ā.	aṣ̌a-	NOUN	_	Case=Ins|Gender=Neut|Number=Sing	2	obl	_	Gloss=order
+7	xšaϑrəm	xšaϑrəm	xšaϑra-	NOUN	_	Case=Acc|Gender=Neut|Number=Sing	4	conj	_	Gloss=power|SpaceAfter=No
+8	cā.	-ca	CCONJ	_	_	7	cc	_	Gloss=and
+9	auuat̰.	auuaṇt-	ADJ	_	Case=Acc|Gender=Neut|Number=Sing	7	appos	_	Gloss=that-much
+10	vohū.	vahu-	ADJ	_	Case=Ins|Gender=Neut|Number=Sing	11	amod	_	Gloss=good
+11	manaŋhā.	manah-	NOUN	_	Case=Ins|Gender=Neut|Number=Sing	9	nmod	_	Gloss=thought
+12	yā.	ya-	PRON	_	Case=Ins|Gender=Fem|Number=Sing|PronType=Rel	16	obl	_	Gloss=which
+13	hušəitīš.	hušəiti-	NOUN	_	Case=Acc|Gender=Fem|Number=Plur	16	obj	_	Gloss=good-dwelling
+14	rāmąm		rāman-	NOUN	_	Case=Acc|Gender=Neut|Number=Plur	13	conj	_	Gloss=peace|SpaceAfter=No
+15	cā.	-ca	CCONJ	_	_	14	cc	_	Gloss=and
+16	dāt̰.	dā-	VERB	_	Aspect=Perf|Mood=Sub|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	9	ccomp	_	Gloss=give
+
+# sent_id = GY29.10.1
+# text = azə̄mcīt̰. ahiiā. mazdā. ϑβąm. mə̄ṇghī. paōuruuīm. vaēdəm.
+# translation = I myself, O Mazda, think you are the first owner of this."
+# org_sent_id = GY29.10.1
+1	azə̄m	azə̄m	PRON	_	Case=Nom|Number=Sing|Person=1|PronType=Prs	6	nsubj	_	Gloss=I|SpaceAfter=No
+2	cīt̰.	-cīt̰	PART	_	_	1	advmod	_	Gloss=itself
+3	ahiiā.	a-	PRON	_	Case=Gen|Gender=Neut|Number=Sing|PronType=Dem	8	nmod	_	Gloss=this
+4	mazdā.	mazdā-	PROPN	_	Case=Voc|Gender=Masc|Number=Sing	6	vocative	_	Gloss=Mazda
+5	ϑβąm.	tū	PRON	_	Case=Acc|Number=Sing|Person=2|PronType=Prs	6	obj	_	Gloss=you
+6	mə̄ṇghī.	man-	VERB	_	Aspect=Perf|Mood=Jus|Number=Sing|Person=1|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Gloss=think
+7	paōuruuīm.	pauruuiia-	ADJ	_	Case=Acc|Gender=Masc|Number=Sing	7	amod	_	Gloss=first
+8	vaēdəm.	vaēda-	NOUN	_	Case=Acc|Gender=Masc|Number=Sing	5	appos	_	Gloss=owner
+
+# sent_id = GY29.11.0
+# text = kudā. aṣ̌əm. vohucā. manō. xšaϑrəmcā.
+# translation = "Where are order, good thought, and power?
+# org_sent_id = GY29.11.0
+1	kudā.	kudā	ADV	_	_	2	advmod	_	Gloss=when
+2	aṣ̌əm.	aṣ̌a-	NOUN	_	Case=Acc|Gender=Neut|Number=Sing	0	root	_	Gloss=order
+3	vohu	vahu-	ADJ	_	Case=Acc|Gender=Neut|Number=Sing	5	amod	_	Gloss=good|SpaceAfter=No
+4	cā.	-ca	CCONJ	_	_	5	cc	_	Gloss=and
+5	manō.	manah-	NOUN	_	Case=Nom|Gender=Neut|Number=Sing	2	conj	_	Gloss=thought
+6	xšaϑrəm	xšaϑra-	NOUN	_	Case=Acc|Gender=Neut|Number=Sing	2	conj	_	Gloss=power|SpaceAfter=No
+7	cā.	-ca	CCONJ	_	_	6	cc	_	Gloss=and
+
+# sent_id = GY29.11.1
+# text = at̰. mā. mašā.
+# translation = Then come to me.
+# org_sent_id = GY29.11.1
+1	at̰.	at̰	PART	_	_	3	advmod	_	Gloss=thus
+2	mā.	azə̄m	PRON	_	Case=Acc|Number=Sing|Person=1|PronType=Prs	3	obl	_	Gloss=I
+3	mašā.	ar-	VERB	_	Aspect=Perf|Mood=Imp|Number=Plur|Person=2|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	Gloss=come
+
+# sent_id = GY29.11.2
+# text = yūžə̄m. mazdā. fraxšnənē. mazōi. magāi. ā. paitī.zānatā.
+# translation = You all, O Wise One, in anticipation of the great offering, come here to me!
+# org_sent_id = GY29.11.2
+1	yūžə̄m.	yūš	PRON	_	Case=Nom|Number=Plur|Person=2|PronType=Prs	7	nsubj	_	Gloss=you
+2	mazdā.	mazdā-	PROPN	_	Case=Voc|Gender=Masc|Number=Sing	7	vocative	_	Gloss=Mazda
+3	fraxšnənē.	fraxšnəna-	NOUN	_	Case=Loc|Gender=Neut|Number=Sing	7	obl	_	Gloss=foreknowledge
+4	mazōi.	maz-	ADJ	_	Case=Dat|Gender=Masc|Number=Sing	5	amod	_	Gloss=great
+5	magāi.	maga-	NOUN	_	Case=Dat|Gender=Masc|Number=Sing	3	nmod	_	Gloss=exchange-ceremony
+6	ā.	ā	ADV	_	_	7	advmod	_	Gloss=here
+7	paitī.zānatā.	paitī.zan-	VERB	_	Aspect=Imp|Mood=Imp|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	Gloss=come
+
+# sent_id = GY29.11.3
+# text = ahurā. nū. nā̊. auuarə̄. ə̄ɱā. rātōiš. yūšmāuuatąm.
+# translation = O Lord, come down to us now, on account of our gift, for those like you."
+# org_sent_id = GY29.11.3
+1	ahurā.ahura-	NOUN	_	Case=Voc|Gender=Masc|Number=Sing	3	vocative	_	Gloss=Lord
+2	nū.	nū	ADV	_	_	4	advmod	_	Gloss=now
+3	nā̊.	vaēm	PRON	_	Case=Acc|Number=Plur|Person=1|PronType=Prs	4	obl	_	Gloss=you
+4	auuarə̄.	auuarə	ADV	_	_	0	root	_	Gloss=hither
+5	ə̄ɱā.	vaēm	PRON	_	Case=Ins|Number=Plur|Person=1|PronType=Prs	4	obl	_	Gloss=you
+6	rātōiš.	rāiti-	NOUN	_	Case=Gen|Gender=Fem|Number=Sing	4	obl	_	Gloss=gift	
+7	yūšmāuuatąm.	yūšmāuuaṇt-	ADJ	_	Case=Gen|Gender=Masc|Number=Plur	6	nmod	_	Gloss=someone-like-you
+
+# sent_id = GY29.12
+# text = xšmāuuiia. gə̄uš. uruuąm. hāitīm. yazamaide.
+# translation = We worship the soul of your cow, the living being.
+# org_sent_id = GY29.12
+1	xšmāuuiia.	yūš	PRON	_	Case=Dat|Number=Plur|Person=2|PronType=Prs	5	iobj	_	Gloss=you
+2	gə̄uš.	gao-	NOUN	_	Case=Gen|Gender=Fem|Number=Sing	3	nmod	_	Gloss=cow
+3	uruuąm.	uruuan-	NOUN	_	Case=Acc|Gender=Masc|Number=Sing	5	obj	_	Gloss=soul
+4	hāitīm.	hāiti-	NOUN	_	Case=Acc|Gender=Fem|Number=Sing	3	appos	_	Gloss=chapter
+5	yazamaide.	yaz-	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	Gloss=worship
