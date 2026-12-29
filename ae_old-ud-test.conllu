@@ -850,7 +850,7 @@
 7	hiiat̰	ya-	PRON	_	Case=Nom|Gender=Neut|Number=Sing|PronType=Rel	9	iobj	_	Gloss=which|SpaceAfter=No
 8	cīt̰.	-cīt̰	PART	_	_	7	advmod	_	Gloss=itself
 9	vīdušē.	vaēd-	VERB	_	Aspect=Perf|Case=Dat|Gender=Masc|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	6	ccomp	_	Gloss=know
-10	staōtā	staota-	NOUN	_	Case=Nom|Gender=Neut|Number=Plur	appos	2	_	Gloss=song-of-praise|SpaceAfter=No
+10	staōtā	staota-	NOUN	_	Case=Nom|Gender=Neut|Number=Plur	2	appos	_	Gloss=song-of-praise|SpaceAfter=No
 11	cā.	-ca	CCONJ	_	_	10	cc	_	Gloss=and
 12	ahurāi.	ahura-	NOUN	_	Case=Dat|Gender=Masc|Number=Sing	10	nmod	_	Gloss=Lord
 13	yesńiiā	yesniia-	NOUN	_	Case=Nom/Acc|Gender=Neut|Number=Plur	10	conj	_	Gloss=ritual-performance|SpaceAfter=No
@@ -892,7 +892,7 @@
 12	yā̊ŋhō.	yāh-	NOUN	_	Case=Abl|Gender=Neut|Number=Sing	1	obl	_	Gloss=audition
 13	aɱāi.	a-	PRON	_	Case=Dat|Gender=Masc|Number=Sing|PronType=Dem	15	obl	_	Gloss=this
 14	nə̄.	vaēm	PRON	_	Case=Dat|Number=Plur|Person=1|PronType=Prs	15	iobj	_	Gloss=we
-15	sazdiiāi.	sąh-	VERB	_	Aspect=Imp|Case=Dat|Tense=Pres|VerbForm=Inf|Voice=Act	1	cconj	_	Gloss=announce
+15	sazdiiāi.	sąh-	VERB	_	Aspect=Imp|Case=Dat|Tense=Pres|VerbForm=Inf|Voice=Act	1	ccomp	_	Gloss=announce
 16	baōdaṇtō.	vaēd-	VERB	_	Aspect=Imp|Case=Nom|Gender=Masc|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	15	nsubj	_	Gloss=to-be-conscious
 17	paitī.	paitī	ADV	_	_	15	advmod	_	Gloss=in-return
 
@@ -906,7 +906,7 @@
 4	pouruiiē.	pauruuiia-	NUM	_	Case=Nom|Gender=Masc|Number=Dual|NumType=Ord	3	amod	_	Gloss=first
 5	yā.	ya-	PRON	_	Case=Nom|Gender=Masc|Number=Dual|PronType=Rel	8	nsubj	_	Gloss=which
 6	yə̄mā.	yə̄ma-	NOUN	_	Case=Nom|Gender=Masc|Number=Dual	5	appos	_	Gloss=twin
-7	xᵛafənā.	xᵛafna-	NOUN	_	Case=Nom|Gender=Neut|Number=Dual	conj	6	_	Gloss=sleep
+7	xᵛafənā.	xᵛafna-	NOUN	_	Case=Nom|Gender=Neut|Number=Dual	6	conj	_	Gloss=sleep
 8	asruuātəm.	srao-	VERB	_	Aspect=Perf|Mood=Ind|Number=Dual|Person=3|Tense=Past|VerbForm=Fin|Voice=Mid	3	cconj	_	Gloss=hear
 9	manahi	manah-	NOUN	_	Case=Nom|Gender=Neut|Number=Dual	15	nmod	_	Gloss=thought|SpaceAfter=No
 10	cā.	-ca	CCONJ	_	_	9	cc	_	Gloss=and
@@ -940,7 +940,7 @@
 4	tā.	ta-	PRON	_	Case=Nom|Gender=Masc|Number=Dual|PronType=Dem	6	amod	_	Gloss=that
 5	hə̄m.	hə̄m	ADV	_	_	7	advmod	_	Gloss=together
 6	maińiiū.	maniiu-	NOUN	_	Case=Nom|Gender=Masc|Number=Dual	7	nsubj	_	Gloss=spirit
-7	jasaētəm.	gam-	VERB	_	Aspect=Imp|Mood=Jus|Number=Dual|Person=3|Tense=Pres|VerbForm=Fin|Voice=Mid	9	cconj	_	Gloss=go
+7	jasaētəm.	gam-	VERB	_	Aspect=Imp|Mood=Jus|Number=Dual|Person=3|Tense=Pres|VerbForm=Fin|Voice=Mid	9	ccomp	_	Gloss=go
 8	paōuruuīm.	paouruuiia-	NUM	_	Case=Acc|Gender=Neut|Number=Sing|NumType=Ord	9	obj	_	Gloss=first
 9	dazdē.	dā-	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Mid	0	root	_	Gloss=give
 10	gaēm	gaiia-	NOUN	_	Case=Acc|Gender=Masc|Number=Sing	8	appos	_	Gloss=life|SpaceAfter=No
@@ -949,7 +949,7 @@
 13	cā.	-ca	CCONJ	_	_	12	cc	_	Gloss=and
 14	yaϑā	yaϑā	ADV	_	_	16	mark	_	Gloss=how|SpaceAfter=No
 15	cā.	-ca	CCONJ	_	_	14	cc	_	Gloss=and
-16	aŋhat̰	ah-	VERB	_	Aspect=Imp|Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	conj	_	Gloss=be
+16	aŋhat̰.	ah-	VERB	_	Aspect=Imp|Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	conj	_	Gloss=be
 17	apə̄məm.	apə̄ma-	ADJ	_	Case=Acc|Gender=Neut|Number=Sing	16	advmod	_	Gloss=last
 18	aŋhuš.	ahu-	NOUN	_	Case=Nom|Gender=Masc|Number=Sing	16	nsubj	_	Gloss=existence
 
@@ -1005,7 +1005,7 @@
 # text = aiiā̊. nōit̰. ərəš. vīš́iiātā. daēuuācinā. hiiat̰. īš. ā.dəbaōmā. pərəsmanə̄ṇg. upā.jasat̰. hiiat̰. vərənātā. acištəm. manō.
 # translation = Of these two, the followers of the lie in particular did not distinguish correctly, for deception came upon them while they were deliberating, so that they chose the worst thought.
 # org_sent_id = GY30.6.0
-1	aiiā̊.	a-	PRON	_	Case=Gen|Gender=masc|Number=Dual|PronType=Dem	4	obl	_	Gloss=this
+1	aiiā̊.	a-	PRON	_	Case=Gen|Gender=Masc|Number=Dual|PronType=Dem	4	obl	_	Gloss=this
 2	nōit̰.	nōit̰	ADV	_	_	4	advmod	_	Gloss=not
 3	ərəš.	ərəš	ADV	_	_	4	advmod	_	Gloss=straight
 4	vīš́iiātā.	vī.caē-	VERB	_	Aspect=Perf|Mood=Jus|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Mid	0	root	_	Gloss=distinguish
@@ -1028,7 +1028,7 @@
 # org_sent_id = GY30.6.1
 1	at̰.	at̰	PART	_	_	3	advmod	_	Gloss=thus
 2	aēšəməm.	aēšəma-	NOUN	_	Case=Acc|Gender=Masc|Number=Sing	3	obl	_	Gloss=wrath
-3	hə̄ṇ.duuārəṇtā.	hə̄m.duuar-	VERB	_	Aspect=Imp|Mood=Jus|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Mid	0	root	_	Gloss=run-together
+3	hə̄ṇduuārəṇtā.	hə̄m.duuar-	VERB	_	Aspect=Imp|Mood=Jus|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Mid	0	root	_	Gloss=run-together
 4	yā.	ya-	PRON	_	Case=Ins|Gender=Fem|Number=Sing|PronType=Rel	5	obl	_	Gloss=which
 5	bąnaiiən.	ban-	VERB	_	Aspect=Imp|Mood=Jus|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	ccomp	_	Gloss=sicken
 6	ahūm.	ahu-	NOUN	_	Case=Acc|Gender=Masc|Number=Sing	5	obj	_	Gloss=existence
@@ -1089,7 +1089,7 @@
 12	vohū.	vahu-	ADJ	_	Case=Ins|Gender=Neut|Number=Sing	13	amod	_	Gloss=good
 13	manaŋhā.	manah-	NOUN	_	Case=Ins|Gender=Neut|Number=Sing	14	obl	_	Gloss=thought
 14	vōiuuīdāitī.	vaēd-	VERB	_	Aspect=Imp|Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	Gloss=know
-15	aēibiiō.	a-	PRON	_	Case=Dat|Gender=Masc|Number=Plur|PronType=Dem	15	iobj	_	Gloss=this
+15	aēibiiō.	a-	PRON	_	Case=Dat|Gender=Masc|Number=Plur|PronType=Dem	14	iobj	_	Gloss=this
 16	sastē.	sąh-	VERB	_	Aspect=Imp|Tense=Pres|VerbForm=Inf|Voice=Act	14	conj	_	Gloss=announce
 17	ahurā.	ahura-	NOUN	_	Case=Voc|Gender=Masc|Number=Sing	16	vocative	_	Gloss=Lord
 18	yōi.	ya-	PRON	_	Case=Nom|Gender=Masc|Number=Plur|PronType=Rel	20	nsubj	_	Gloss=which
@@ -1125,7 +1125,7 @@
 21	manā̊.	manah-	NOUN	_	Case=Nom|Gender=Neut|Number=Plur	22	nsubj	_	Gloss=thought
 22	bauuat̰.	bao-	VERB	_	Aspect=Perf|Mood=Sub|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	9	ccomp	_	Gloss=become
 23	yaϑrā.	yaϑrā	SCONJ	_	_	25	mark	_	Gloss=where
-24	cistiš.	cisti-	NOUN	_	Case=Nom|Gender=Fem|Number=Sing	24	nsubj	_	Gloss=understanding
+24	cistiš.	cisti-	NOUN	_	Case=Nom|Gender=Fem|Number=Sing	25	nsubj	_	Gloss=understanding
 25	aŋhat̰.	ah-	VERB	_	Aspect=Imp|Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	ccomp	_	Gloss=be
 26	maēϑā.	maēϑā	ADV	_	_	25	advmod	_	Gloss=in-agreement
 
@@ -1158,7 +1158,7 @@
 10	cā.	-ca	CCONJ	_	_	9	cc	_	Gloss=and
 11	yōi.	ya-	PRON	_	Case=Nom|Gender=Masc|Number=Plur|PronType=Rel	12	nsubj	_	Gloss=which
 12	zazəṇtī.	zā-	VERB	_	Aspect=Imp|Mood=Sub|Number=Pers|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	ccomp	_	Gloss=leave-behind
-13	vaŋhāu.	vahu-	ADJ	_	Case=Loc|Gender=Neut|Number=Sing	13	amod	_	Gloss=good
+13	vaŋhāu.	vahu-	ADJ	_	Case=Loc|Gender=Neut|Number=Sing	14	amod	_	Gloss=good
 14	srauuahī.	srauuaha-	NOUN	_	Case=Loc|Gender=Neut|Number=Sing	12	obl	_	Gloss=fame
 
 # sent_id = GY30.11
@@ -1172,7 +1172,7 @@
 5	yā.	ya-	PRON	_	Case=Acc|Gender=Fem|Number=Sing|PronType=Rel	7	obj	_	Gloss=which
 6	mazdā̊.	mazdā-	PROPN	_	Case=Nom|Gender=Masc|Number=Sing	7	nsubj	_	Gloss=Mazda
 7	dadāt̰.	dā-	VERB	_	Aspect=Imp|Mood=Jus|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	ccomp	_	Gloss=give
-8	maṣ̌iiā̊ŋhō.	maṣ̌iia-	NOUN	Case=Voc|Gender=Masc|Number=Pul	7	vocative	_	Gloss=mortal
+8	maṣ̌iiā̊ŋhō.	maṣ̌iia-	NOUN	_	Case=Voc|Gender=Masc|Number=Plur	7	vocative	_	Gloss=mortal
 9	xᵛīti	xᵛīti-	NOUN	_	Case=Nom|Gender=Fem|Number=Sing	3	appos	_	Gloss=well-being
 10	cā.	-ca	CCONJ	_	_	9	cc	_	Gloss=and
 11	ə̄nəitī.	ə̄nəiti-	NOUN	_	Case=Nom|Gender=Fem|Number-Sing	9	conj	_	Gloss=lack-of-well-being
